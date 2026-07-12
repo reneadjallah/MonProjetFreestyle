@@ -20,7 +20,7 @@ pipeline {
         
         stage('Test') {
             steps {
-                echo '=== Phase de Test ==='
+                echo '=== Phase de Test validée par Rene ==='
                 // On lance les tests Maven
                 sh 'mvn -f mon-app/pom.xml test'
             }
