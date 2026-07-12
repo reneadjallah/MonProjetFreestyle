@@ -1,5 +1,5 @@
 pipeline {
-    agent any
+    agent { label 'linux' }
 
     tools {
         // Indique ici le nom de ton installation Maven dans Jenkins (probablement M3)
